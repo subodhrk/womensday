@@ -1,0 +1,1258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Happy Women's Day, Aarya! 💛</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,600;1,300;1,600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #C9962A;
+    --gold-light: #E8C16A;
+    --gold-pale: #FBF0D5;
+    --ivory: #FDFAF3;
+    --brown: #4A2E0E;
+    --brown-mid: #7A4F22;
+    --cream: #F5E6C4;
+    --blush: #F2D5A0;
+    --deep: #1A0E04;
+    --accent: #D4A843;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--ivory);
+    color: var(--brown);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+    max-width: 430px;
+    margin: 0 auto;
+    position: relative;
+  }
+
+  /* ---- NOISE TEXTURE OVERLAY ---- */
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0.5;
+  }
+
+  /* ---- SCROLL ANIMATIONS ---- */
+  .reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s cubic-bezier(0.16,1,0.3,1), transform 0.8s cubic-bezier(0.16,1,0.3,1);
+  }
+  .reveal.left { transform: translateX(-40px); }
+  .reveal.right { transform: translateX(40px); }
+  .reveal.scale { transform: scale(0.88); }
+  .reveal.visible {
+    opacity: 1;
+    transform: none;
+  }
+
+  /* ==============================
+     SECTION 1 — HERO
+  ============================== */
+  .hero {
+    min-height: 100svh;
+    background: linear-gradient(165deg, #2B1506 0%, #5C2F0A 40%, #C9962A 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 24px 48px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-bg-circle {
+    position: absolute;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(201,150,42,0.25) 0%, transparent 70%);
+  }
+  .hero-bg-circle.c1 { width: 400px; height: 400px; top: -100px; right: -150px; }
+  .hero-bg-circle.c2 { width: 300px; height: 300px; bottom: 0px; left: -80px; }
+
+  /* Kaju Katli diamond grid bg */
+  .hero-diamonds {
+    position: absolute;
+    inset: 0;
+    opacity: 0.07;
+    background-image: repeating-linear-gradient(
+      45deg,
+      var(--gold-light) 0px, var(--gold-light) 1px,
+      transparent 1px, transparent 28px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      var(--gold-light) 0px, var(--gold-light) 1px,
+      transparent 1px, transparent 28px
+    );
+  }
+
+  .hero-date {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    margin-bottom: 24px;
+    opacity: 0.8;
+  }
+
+  .hero-womens {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 18px;
+    color: var(--gold-light);
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+    opacity: 0.9;
+  }
+
+  .hero-title {
+    font-family: 'Playfair Display', serif;
+    font-weight: 900;
+    font-size: 64px;
+    line-height: 0.9;
+    color: var(--ivory);
+    text-align: center;
+    letter-spacing: -1px;
+    position: relative;
+  }
+
+  .hero-title span {
+    display: block;
+    background: linear-gradient(135deg, #FBF0D5, #E8C16A, #C9962A);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .hero-subtitle {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    font-style: italic;
+    font-weight: 300;
+    color: rgba(251,240,213,0.7);
+    margin-top: 12px;
+    letter-spacing: 1px;
+  }
+
+  .hero-diamond-icon {
+    margin: 32px 0;
+    position: relative;
+  }
+
+  .diamond-svg {
+    width: 72px;
+    height: 72px;
+    animation: float 3s ease-in-out infinite;
+    filter: drop-shadow(0 8px 24px rgba(201,150,42,0.6));
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    50% { transform: translateY(-10px) rotate(5deg); }
+  }
+
+  .hero-tagline {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    color: rgba(251,240,213,0.6);
+    text-align: center;
+    line-height: 1.6;
+    max-width: 280px;
+  }
+
+  .hero-scroll {
+    position: absolute;
+    bottom: 32px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    color: rgba(251,240,213,0.4);
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+  }
+
+  .scroll-line {
+    width: 1px;
+    height: 40px;
+    background: linear-gradient(to bottom, transparent, rgba(201,150,42,0.6));
+    animation: scrollPulse 2s ease-in-out infinite;
+  }
+
+  @keyframes scrollPulse {
+    0%, 100% { opacity: 0.4; transform: scaleY(1); }
+    50% { opacity: 1; transform: scaleY(1.2); }
+  }
+
+  /* ==============================
+     SECTION 2 — INTRO QUOTE
+  ============================== */
+  .section-quote {
+    background: var(--gold-pale);
+    padding: 64px 32px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .section-quote::before {
+    content: '❝';
+    position: absolute;
+    top: 20px;
+    left: 24px;
+    font-size: 120px;
+    color: var(--gold);
+    opacity: 0.12;
+    font-family: 'Playfair Display', serif;
+    line-height: 1;
+  }
+
+  .quote-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 26px;
+    font-style: italic;
+    font-weight: 300;
+    color: var(--brown);
+    line-height: 1.5;
+    position: relative;
+    z-index: 1;
+  }
+
+  .quote-author {
+    margin-top: 16px;
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 500;
+  }
+
+  /* ==============================
+     SECTION 3 — FOR AARYA
+  ============================== */
+  .section-aarya {
+    background: var(--brown);
+    padding: 64px 28px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .section-aarya::after {
+    content: 'आर्या';
+    position: absolute;
+    bottom: -20px;
+    right: -10px;
+    font-family: 'Playfair Display', serif;
+    font-size: 100px;
+    font-weight: 900;
+    color: rgba(201,150,42,0.08);
+    pointer-events: none;
+  }
+
+  .label-tag {
+    display: inline-block;
+    font-size: 10px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    border: 1px solid rgba(201,150,42,0.4);
+    padding: 5px 14px;
+    border-radius: 2px;
+    margin-bottom: 24px;
+  }
+
+  .section-aarya h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 44px;
+    font-weight: 900;
+    color: var(--ivory);
+    line-height: 1.1;
+    margin-bottom: 8px;
+  }
+
+  .section-aarya h2 em {
+    font-style: italic;
+    color: var(--gold-light);
+  }
+
+  .aarya-desc {
+    font-size: 15px;
+    line-height: 1.8;
+    color: rgba(251,240,213,0.7);
+    margin-top: 20px;
+  }
+
+  .aarya-desc strong {
+    color: var(--gold-light);
+    font-weight: 500;
+  }
+
+  .divider-diamond {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 32px 0;
+  }
+
+  .divider-diamond .line {
+    flex: 1;
+    height: 1px;
+    background: rgba(201,150,42,0.3);
+  }
+
+  .divider-diamond .gem {
+    width: 10px;
+    height: 10px;
+    background: var(--gold);
+    transform: rotate(45deg);
+    flex-shrink: 0;
+  }
+
+  /* ==============================
+     SECTION 4 — TRAITS
+  ============================== */
+  .section-traits {
+    background: var(--cream);
+    padding: 64px 24px;
+  }
+
+  .section-header {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+
+  .section-header .eyebrow {
+    font-size: 10px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 10px;
+  }
+
+  .section-header h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    font-weight: 700;
+    color: var(--brown);
+    line-height: 1.2;
+  }
+
+  .trait-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+
+  .trait-card {
+    background: var(--ivory);
+    border-radius: 4px;
+    padding: 22px 18px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(74,46,14,0.08);
+  }
+
+  .trait-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--gold), var(--gold-light));
+  }
+
+  .trait-card.wide {
+    grid-column: span 2;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .trait-icon {
+    font-size: 28px;
+    margin-bottom: 10px;
+    display: block;
+  }
+
+  .trait-card.wide .trait-icon {
+    margin-bottom: 0;
+    font-size: 36px;
+    flex-shrink: 0;
+  }
+
+  .trait-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--brown);
+    margin-bottom: 4px;
+  }
+
+  .trait-desc {
+    font-size: 11px;
+    line-height: 1.5;
+    color: var(--brown-mid);
+    opacity: 0.8;
+  }
+
+  /* ==============================
+     SECTION 5 — KAJU KATLI
+  ============================== */
+  .section-kaju {
+    background: linear-gradient(160deg, #3D1E07 0%, #6B3A14 100%);
+    padding: 72px 28px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* Animated diamond bg */
+  .kaju-diamond-bg {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+  }
+
+  .kaju-diamond-bg .kd {
+    position: absolute;
+    background: rgba(201,150,42,0.12);
+    transform: rotate(45deg);
+    border: 1px solid rgba(201,150,42,0.15);
+    animation: drift linear infinite;
+  }
+
+  @keyframes drift {
+    0% { transform: rotate(45deg) translateY(0); }
+    100% { transform: rotate(45deg) translateY(-120px); }
+  }
+
+  .kaju-label {
+    display: inline-block;
+    font-size: 10px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold-light);
+    margin-bottom: 16px;
+  }
+
+  .section-kaju h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    font-weight: 900;
+    color: var(--ivory);
+    line-height: 1.1;
+    margin-bottom: 24px;
+  }
+
+  .section-kaju h2 span {
+    background: linear-gradient(135deg, #FBF0D5, #E8C16A);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-style: italic;
+  }
+
+  .kaju-poem {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+    font-style: italic;
+    font-weight: 300;
+    color: rgba(251,240,213,0.85);
+    line-height: 1.9;
+    border-left: 2px solid var(--gold);
+    padding-left: 20px;
+    margin: 24px 0;
+  }
+
+  .kaju-poem span {
+    color: var(--gold-light);
+    font-weight: 600;
+  }
+
+  /* Big Kaju SVG */
+  .kaju-visual {
+    text-align: center;
+    margin: 40px 0 32px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .kaju-svg-wrap {
+    display: inline-block;
+    animation: kasteFloat 4s ease-in-out infinite;
+    filter: drop-shadow(0 12px 32px rgba(201,150,42,0.5));
+  }
+
+  @keyframes kasteFloat {
+    0%, 100% { transform: translateY(0) rotate(-3deg); }
+    50% { transform: translateY(-14px) rotate(3deg); }
+  }
+
+  /* ==============================
+     SECTION 6 — AI PROF
+  ============================== */
+  .section-ai {
+    background: var(--ivory);
+    padding: 72px 28px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .ai-glow-bg {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(201,150,42,0.15) 0%, transparent 70%);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+  }
+
+  .ai-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--brown);
+    color: var(--gold-light);
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 8px 16px;
+    border-radius: 2px;
+    margin-bottom: 24px;
+  }
+
+  .ai-badge .dot {
+    width: 6px;
+    height: 6px;
+    background: var(--gold);
+    border-radius: 50%;
+    animation: blink 1.5s ease-in-out infinite;
+  }
+
+  @keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.3; }
+  }
+
+  .section-ai h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    font-weight: 900;
+    line-height: 1.1;
+    color: var(--brown);
+    margin-bottom: 20px;
+  }
+
+  .section-ai h2 em {
+    font-style: italic;
+    color: var(--gold);
+  }
+
+  .ai-subjects {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 24px 0;
+  }
+
+  .ai-subject-pill {
+    background: var(--cream);
+    border: 1px solid var(--blush);
+    border-radius: 100px;
+    font-size: 12px;
+    padding: 6px 14px;
+    color: var(--brown-mid);
+    font-weight: 500;
+    transition: all 0.3s;
+  }
+
+  .ai-subject-pill:hover {
+    background: var(--gold);
+    color: var(--ivory);
+    border-color: var(--gold);
+  }
+
+  .ai-desc {
+    font-size: 15px;
+    line-height: 1.8;
+    color: var(--brown-mid);
+  }
+
+  .ai-desc strong { color: var(--brown); }
+
+  /* Neural net viz */
+  .neural-viz {
+    margin: 32px 0;
+    background: var(--brown);
+    border-radius: 12px;
+    padding: 28px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .neural-viz svg { width: 100%; display: block; }
+
+  /* ==============================
+     SECTION 7 — LINES FOR WOMEN
+  ============================== */
+  .section-lines {
+    background: var(--cream);
+    padding: 64px 28px;
+  }
+
+  .lines-header {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    font-weight: 900;
+    color: var(--brown);
+    margin-bottom: 40px;
+    line-height: 1.2;
+  }
+
+  .lines-header em { font-style: italic; color: var(--gold); }
+
+  .quote-card {
+    background: var(--ivory);
+    border-radius: 4px;
+    padding: 28px 24px;
+    margin-bottom: 16px;
+    position: relative;
+    box-shadow: 0 2px 16px rgba(74,46,14,0.07);
+    border-left: 3px solid var(--gold);
+  }
+
+  .quote-card .q-text {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 19px;
+    font-style: italic;
+    font-weight: 300;
+    color: var(--brown);
+    line-height: 1.6;
+  }
+
+  .quote-card .q-by {
+    margin-top: 12px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+
+  .quote-card.dark {
+    background: var(--brown);
+    border-left-color: var(--gold-light);
+  }
+
+  .quote-card.dark .q-text { color: var(--gold-pale); }
+  .quote-card.dark .q-by { color: var(--gold-light); }
+
+  /* ==============================
+     SECTION 8 — PERSONAL MSG
+  ============================== */
+  .section-msg {
+    background: linear-gradient(170deg, #C9962A 0%, #8B5A12 50%, #3D1E07 100%);
+    padding: 72px 28px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .section-msg::before {
+    content: '✦';
+    position: absolute;
+    font-size: 240px;
+    color: rgba(255,255,255,0.03);
+    top: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .msg-eyebrow {
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: rgba(251,240,213,0.6);
+    margin-bottom: 20px;
+  }
+
+  .msg-main {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 900;
+    color: var(--ivory);
+    line-height: 1.1;
+    margin-bottom: 24px;
+  }
+
+  .msg-main span {
+    display: block;
+    font-style: italic;
+    background: linear-gradient(135deg, #FBF0D5, #E8C16A, #C9962A);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-size: 56px;
+  }
+
+  .msg-body {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-style: italic;
+    font-weight: 300;
+    color: rgba(251,240,213,0.8);
+    line-height: 1.7;
+    max-width: 320px;
+    margin: 0 auto 32px;
+  }
+
+  /* Stars */
+  .stars-row {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin: 24px 0;
+  }
+
+  .star {
+    width: 24px;
+    height: 24px;
+    animation: sparkle 2s ease-in-out infinite;
+  }
+
+  .star:nth-child(2) { animation-delay: 0.3s; }
+  .star:nth-child(3) { animation-delay: 0.6s; }
+  .star:nth-child(4) { animation-delay: 0.9s; }
+  .star:nth-child(5) { animation-delay: 1.2s; }
+
+  @keyframes sparkle {
+    0%, 100% { opacity: 0.5; transform: scale(1) rotate(0deg); }
+    50% { opacity: 1; transform: scale(1.3) rotate(20deg); }
+  }
+
+  .msg-from {
+    font-size: 13px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: rgba(251,240,213,0.5);
+    margin-top: 32px;
+  }
+
+  /* ==============================
+     SECTION 9 — FOOTER
+  ============================== */
+  .footer {
+    background: var(--deep);
+    padding: 48px 28px;
+    text-align: center;
+  }
+
+  .footer-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 900;
+    font-style: italic;
+    color: var(--gold);
+    margin-bottom: 12px;
+  }
+
+  .footer-sub {
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: rgba(201,150,42,0.4);
+    margin-bottom: 24px;
+  }
+
+  .footer-line {
+    width: 40px;
+    height: 1px;
+    background: var(--gold);
+    opacity: 0.3;
+    margin: 24px auto;
+  }
+
+  .footer-hearts {
+    font-size: 20px;
+    letter-spacing: 8px;
+  }
+
+  .footer-date {
+    font-size: 12px;
+    color: rgba(201,150,42,0.4);
+    margin-top: 16px;
+    letter-spacing: 1px;
+  }
+
+  /* ==============================
+     FLOATING PARTICLES
+  ============================== */
+  #particles {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 100;
+    overflow: hidden;
+  }
+
+  .particle {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    background: var(--gold);
+    transform: rotate(45deg);
+    animation: particleFly linear infinite;
+    opacity: 0;
+  }
+
+  @keyframes particleFly {
+    0% { transform: rotate(45deg) translateY(0) scale(0); opacity: 0; }
+    10% { opacity: 0.6; transform: rotate(45deg) translateY(-20px) scale(1); }
+    100% { transform: rotate(45deg) translateY(-100vh) scale(0.2); opacity: 0; }
+  }
+
+  /* Progress bar */
+  .progress-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--gold), var(--gold-light));
+    z-index: 1000;
+    transition: width 0.1s;
+    width: 0%;
+  }
+
+</style>
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- Floating particles -->
+<div id="particles"></div>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero">
+  <div class="hero-bg-circle c1"></div>
+  <div class="hero-bg-circle c2"></div>
+  <div class="hero-diamonds"></div>
+
+  <div class="hero-date reveal">March 8 · 2025 · Women's Day</div>
+
+  <div class="hero-womens reveal">A Celebration for</div>
+
+  <h1 class="hero-title reveal">
+    <span>Aarya</span>
+  </h1>
+  <div class="hero-subtitle reveal">The Woman. The Legend.</div>
+
+  <div class="hero-diamond-icon reveal scale">
+    <!-- Kaju Katli SVG Diamond -->
+    <svg class="diamond-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <polygon points="50,5 95,50 50,95 5,50" fill="url(#kajuGrad)" stroke="#E8C16A" stroke-width="1.5"/>
+      <polygon points="50,18 82,50 50,82 18,50" fill="none" stroke="rgba(232,193,106,0.4)" stroke-width="1"/>
+      <polygon points="50,30 70,50 50,70 30,50" fill="rgba(232,193,106,0.2)"/>
+      <line x1="5" y1="50" x2="95" y2="50" stroke="rgba(232,193,106,0.3)" stroke-width="0.5"/>
+      <line x1="50" y1="5" x2="50" y2="95" stroke="rgba(232,193,106,0.3)" stroke-width="0.5"/>
+      <defs>
+        <linearGradient id="kajuGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+          <stop offset="0%" style="stop-color:#C9962A;stop-opacity:1"/>
+          <stop offset="50%" style="stop-color:#E8C16A;stop-opacity:1"/>
+          <stop offset="100%" style="stop-color:#9B6E1A;stop-opacity:1"/>
+        </linearGradient>
+      </defs>
+    </svg>
+  </div>
+
+  <p class="hero-tagline reveal">Sweet as Kaju Katli · Brilliant as AI · Free as the Sky</p>
+
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ===================== QUOTE ===================== -->
+<section class="section-quote">
+  <p class="quote-text reveal">
+    "She is not just a woman —<br>she is an <em>algorithm</em> of grace,<br>a masterpiece shaped with<br>cashew and gold."
+  </p>
+  <p class="quote-author reveal">— For Aarya, on Women's Day</p>
+</section>
+
+<!-- ===================== FOR AARYA ===================== -->
+<section class="section-aarya">
+  <div class="label-tag reveal">The One & Only</div>
+  <h2 class="reveal">She is<br><em>Aarya.</em></h2>
+
+  <p class="aarya-desc reveal">
+    A woman who walks into the room and <strong>changes the temperature</strong>. 
+    Who teaches machines to think while humans are still catching up. 
+    Who is <strong>independent by choice</strong>, brilliant by nature, and 
+    sweet enough to make life feel like Kaju Katli.
+  </p>
+
+  <div class="divider-diamond reveal">
+    <div class="line"></div>
+    <div class="gem"></div>
+    <div class="line"></div>
+    <div class="gem"></div>
+    <div class="line"></div>
+  </div>
+
+  <p class="aarya-desc reveal">
+    She doesn't just know <strong>Artificial Intelligence</strong> — 
+    she <em>is</em> the intelligence, and anything but artificial. 
+    She is real, rare, and absolutely <strong>irreplaceable</strong>.
+  </p>
+</section>
+
+<!-- ===================== TRAITS ===================== -->
+<section class="section-traits">
+  <div class="section-header">
+    <p class="eyebrow reveal">What makes her</p>
+    <h3 class="reveal">Perfectly<br>Aarya</h3>
+  </div>
+
+  <div class="trait-grid">
+    <div class="trait-card reveal left" style="transition-delay:0.05s">
+      <span class="trait-icon">🧠</span>
+      <div class="trait-name">AI Mind</div>
+      <div class="trait-desc">Teaches machines to think — sharper than any algorithm.</div>
+    </div>
+    <div class="trait-card reveal right" style="transition-delay:0.1s">
+      <span class="trait-icon">🌸</span>
+      <div class="trait-name">Cute AF</div>
+      <div class="trait-desc">The kind of cute that makes the whole room smile.</div>
+    </div>
+    <div class="trait-card reveal left" style="transition-delay:0.15s">
+      <span class="trait-icon">🦋</span>
+      <div class="trait-name">Independent</div>
+      <div class="trait-desc">Flies on her own wings — no permission needed.</div>
+    </div>
+    <div class="trait-card reveal right" style="transition-delay:0.2s">
+      <span class="trait-icon">✨</span>
+      <div class="trait-name">Radiant</div>
+      <div class="trait-desc">Lights up every room just by being herself.</div>
+    </div>
+    <div class="trait-card wide reveal" style="transition-delay:0.25s">
+      <span class="trait-icon">🍬</span>
+      <div>
+        <div class="trait-name">Sweet & Golden</div>
+        <div class="trait-desc">Like Kaju Katli — crafted with care, coated in gold, impossible to resist, and always the first to disappear from the box.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== KAJU KATLI ===================== -->
+<section class="section-kaju">
+  <div class="kaju-diamond-bg">
+    <div class="kd" style="width:60px;height:60px;top:20%;left:10%;animation-duration:6s;animation-delay:-1s;"></div>
+    <div class="kd" style="width:40px;height:40px;top:60%;right:15%;animation-duration:8s;animation-delay:-3s;"></div>
+    <div class="kd" style="width:80px;height:80px;top:40%;right:-20px;animation-duration:10s;animation-delay:-5s;"></div>
+    <div class="kd" style="width:30px;height:30px;top:10%;right:30%;animation-duration:7s;animation-delay:-2s;"></div>
+  </div>
+
+  <div class="kaju-label reveal">She is like…</div>
+  <h2 class="reveal">The Original<br><span>Kaju Katli</span></h2>
+
+  <!-- Big Kaju Katli SVG -->
+  <div class="kaju-visual reveal scale">
+    <div class="kaju-svg-wrap">
+      <svg width="180" height="160" viewBox="0 0 180 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- Main Kaju Katli diamond shape -->
+        <polygon points="90,8 172,80 90,152 8,80" fill="url(#kajuFill)"/>
+        <!-- Silver foil effect -->
+        <polygon points="90,8 172,80 90,152 8,80" fill="url(#silverFoil)" opacity="0.6"/>
+        <!-- Inner lines for texture -->
+        <line x1="8" y1="80" x2="172" y2="80" stroke="rgba(255,255,255,0.2)" stroke-width="0.5"/>
+        <line x1="90" y1="8" x2="90" y2="152" stroke="rgba(255,255,255,0.2)" stroke-width="0.5"/>
+        <!-- Diagonal cut lines -->
+        <line x1="49" y1="44" x2="131" y2="44" stroke="rgba(255,255,255,0.12)" stroke-width="0.5"/>
+        <line x1="49" y1="116" x2="131" y2="116" stroke="rgba(255,255,255,0.12)" stroke-width="0.5"/>
+        <!-- Gold border -->
+        <polygon points="90,8 172,80 90,152 8,80" fill="none" stroke="url(#borderGold)" stroke-width="2"/>
+        <!-- Sparkle dots -->
+        <circle cx="90" cy="80" r="3" fill="rgba(255,255,255,0.7)"/>
+        <circle cx="50" cy="80" r="1.5" fill="rgba(255,255,255,0.4)"/>
+        <circle cx="130" cy="80" r="1.5" fill="rgba(255,255,255,0.4)"/>
+        <circle cx="90" cy="44" r="1.5" fill="rgba(255,255,255,0.4)"/>
+        <circle cx="90" cy="116" r="1.5" fill="rgba(255,255,255,0.4)"/>
+        <!-- Kaju leaf mark (small) -->
+        <ellipse cx="90" cy="80" rx="18" ry="10" fill="rgba(255,255,255,0.08)" transform="rotate(-30,90,80)"/>
+        <defs>
+          <linearGradient id="kajuFill" x1="8" y1="80" x2="172" y2="80" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#C4A882"/>
+            <stop offset="35%" stop-color="#E8D5B0"/>
+            <stop offset="60%" stop-color="#F0E2C0"/>
+            <stop offset="100%" stop-color="#B8956A"/>
+          </linearGradient>
+          <linearGradient id="silverFoil" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.3"/>
+            <stop offset="30%" stop-color="#E8C16A" stop-opacity="0.2"/>
+            <stop offset="70%" stop-color="#FFFFFF" stop-opacity="0.1"/>
+            <stop offset="100%" stop-color="#C9962A" stop-opacity="0.15"/>
+          </linearGradient>
+          <linearGradient id="borderGold" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#E8C16A"/>
+            <stop offset="50%" stop-color="#FBF0D5"/>
+            <stop offset="100%" stop-color="#C9962A"/>
+          </linearGradient>
+        </defs>
+      </svg>
+    </div>
+  </div>
+
+  <div class="kaju-poem reveal">
+    Like Kaju Katli, she is<br>
+    <span>diamond-shaped</span> — 
+    rare & geometric.<br>
+    <span>Silver-wrapped</span> — 
+    pure on the outside.<br>
+    <span>Sweet at the core</span> — 
+    impossible to forget.<br>
+    Always the <span>best in the box</span>.
+  </div>
+
+  <p style="color:rgba(251,240,213,0.5);font-size:13px;line-height:1.7;" class="reveal">
+    You know how Kaju Katli is the first to be picked? 
+    That's you, Aarya. In every room, in every conversation — 
+    you're the one everyone remembers.
+  </p>
+</section>
+
+<!-- ===================== AI PROF ===================== -->
+<section class="section-ai">
+  <div class="ai-glow-bg"></div>
+
+  <div class="ai-badge reveal">
+    <div class="dot"></div>
+    Professor · AI Expert
+  </div>
+
+  <h2 class="reveal">She teaches<br>machines to<br><em>think.</em></h2>
+
+  <div class="ai-subjects reveal">
+    <span class="ai-subject-pill">Artificial Intelligence</span>
+    <span class="ai-subject-pill">Machine Learning</span>
+    <span class="ai-subject-pill">Deep Learning</span>
+    <span class="ai-subject-pill">Neural Networks</span>
+    <span class="ai-subject-pill">Advanced Computing</span>
+    <span class="ai-subject-pill">Data Science</span>
+  </div>
+
+  <!-- Neural Net Animation -->
+  <div class="neural-viz reveal">
+    <svg viewBox="0 0 300 160" xmlns="http://www.w3.org/2000/svg">
+      <!-- Layer 1: Input -->
+      <circle cx="40" cy="40" r="10" fill="none" stroke="#C9962A" stroke-width="1.5"/>
+      <circle cx="40" cy="80" r="10" fill="none" stroke="#C9962A" stroke-width="1.5"/>
+      <circle cx="40" cy="120" r="10" fill="none" stroke="#C9962A" stroke-width="1.5"/>
+      <!-- Layer 2: Hidden 1 -->
+      <circle cx="120" cy="30" r="10" fill="none" stroke="#E8C16A" stroke-width="1.5"/>
+      <circle cx="120" cy="65" r="10" fill="none" stroke="#E8C16A" stroke-width="1.5"/>
+      <circle cx="120" cy="100" r="10" fill="none" stroke="#E8C16A" stroke-width="1.5"/>
+      <circle cx="120" cy="135" r="10" fill="none" stroke="#E8C16A" stroke-width="1.5"/>
+      <!-- Layer 3: Hidden 2 -->
+      <circle cx="200" cy="50" r="10" fill="none" stroke="#E8C16A" stroke-width="1.5"/>
+      <circle cx="200" cy="90" r="10" fill="none" stroke="#E8C16A" stroke-width="1.5"/>
+      <circle cx="200" cy="130" r="10" fill="none" stroke="#E8C16A" stroke-width="1.5"/>
+      <!-- Layer 4: Output -->
+      <circle cx="270" cy="65" r="12" fill="url(#neuronOut)" stroke="#C9962A" stroke-width="2"/>
+      <circle cx="270" cy="100" r="12" fill="url(#neuronOut)" stroke="#C9962A" stroke-width="2"/>
+      <!-- Connections -->
+      <g stroke="rgba(201,150,42,0.2)" stroke-width="0.5">
+        <line x1="50" y1="40" x2="110" y2="30"/><line x1="50" y1="40" x2="110" y2="65"/>
+        <line x1="50" y1="40" x2="110" y2="100"/><line x1="50" y1="40" x2="110" y2="135"/>
+        <line x1="50" y1="80" x2="110" y2="30"/><line x1="50" y1="80" x2="110" y2="65"/>
+        <line x1="50" y1="80" x2="110" y2="100"/><line x1="50" y1="80" x2="110" y2="135"/>
+        <line x1="50" y1="120" x2="110" y2="30"/><line x1="50" y1="120" x2="110" y2="65"/>
+        <line x1="50" y1="120" x2="110" y2="100"/><line x1="50" y1="120" x2="110" y2="135"/>
+        <line x1="130" y1="30" x2="190" y2="50"/><line x1="130" y1="30" x2="190" y2="90"/>
+        <line x1="130" y1="65" x2="190" y2="50"/><line x1="130" y1="65" x2="190" y2="90"/>
+        <line x1="130" y1="100" x2="190" y2="90"/><line x1="130" y1="100" x2="190" y2="130"/>
+        <line x1="130" y1="135" x2="190" y2="90"/><line x1="130" y1="135" x2="190" y2="130"/>
+        <line x1="210" y1="50" x2="258" y2="65"/><line x1="210" y1="50" x2="258" y2="100"/>
+        <line x1="210" y1="90" x2="258" y2="65"/><line x1="210" y1="90" x2="258" y2="100"/>
+        <line x1="210" y1="130" x2="258" y2="65"/><line x1="210" y1="130" x2="258" y2="100"/>
+      </g>
+      <!-- Animated pulse -->
+      <circle cx="270" cy="65" r="18" fill="none" stroke="#C9962A" stroke-width="1" opacity="0">
+        <animate attributeName="r" values="12;22;12" dur="2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.6;0;0.6" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <defs>
+        <radialGradient id="neuronOut">
+          <stop offset="0%" stop-color="#E8C16A" stop-opacity="0.4"/>
+          <stop offset="100%" stop-color="#C9962A" stop-opacity="0.1"/>
+        </radialGradient>
+      </defs>
+    </svg>
+    <p style="text-align:center;font-size:10px;letter-spacing:2px;color:rgba(201,150,42,0.5);text-transform:uppercase;margin-top:8px;">Neural Network · Designed by Prof. Aarya</p>
+  </div>
+
+  <p class="ai-desc reveal">
+    While others scroll through AI tools, <strong>she writes the curriculum</strong>. 
+    She doesn't just use technology — she shapes how the next generation understands it. 
+    Teaching AI, Data Science, and advanced subjects with the same elegance she carries everywhere.
+  </p>
+</section>
+
+<!-- ===================== LINES FOR WOMEN ===================== -->
+<section class="section-lines">
+  <h3 class="lines-header reveal">Lines for<br>Every <em>Woman</em></h3>
+
+  <div class="quote-card reveal">
+    <p class="q-text">"A woman is the full circle. Within her is the power to create, nurture, and transform."</p>
+    <p class="q-by">— Diane Mariechild</p>
+  </div>
+
+  <div class="quote-card dark reveal">
+    <p class="q-text">"She is clothed in strength and dignity, and she laughs without fear of the future."</p>
+    <p class="q-by">— Proverbs 31:25</p>
+  </div>
+
+  <div class="quote-card reveal">
+    <p class="q-text">"The most courageous act is still to think for yourself. Aloud."</p>
+    <p class="q-by">— Coco Chanel</p>
+  </div>
+
+  <div class="quote-card dark reveal">
+    <p class="q-text">"I am not free while any woman is unfree, even when her shackles are very different from my own."</p>
+    <p class="q-by">— Audre Lorde</p>
+  </div>
+
+  <div class="quote-card reveal">
+    <p class="q-text">"Well-behaved women seldom make history."</p>
+    <p class="q-by">— Laurel Thatcher Ulrich</p>
+  </div>
+
+  <div class="quote-card dark reveal">
+    <p class="q-text">"I raise up my voice — not so I can shout but so that those without a voice can be heard."</p>
+    <p class="q-by">— Malala Yousafzai</p>
+  </div>
+
+  <div class="quote-card reveal">
+    <p class="q-text">"She needed a hero, so that's what she became."</p>
+    <p class="q-by">— Unknown</p>
+  </div>
+</section>
+
+<!-- ===================== PERSONAL MESSAGE ===================== -->
+<section class="section-msg">
+  <p class="msg-eyebrow reveal">A message from your people ✦</p>
+
+  <h2 class="msg-main reveal">
+    Happy<br>
+    <span>Women's Day</span>
+    Aarya!
+  </h2>
+
+  <div class="stars-row reveal">
+    <svg class="star" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" fill="#E8C16A"/></svg>
+    <svg class="star" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" fill="#E8C16A"/></svg>
+    <svg class="star" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" fill="#E8C16A"/></svg>
+    <svg class="star" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" fill="#E8C16A"/></svg>
+    <svg class="star" viewBox="0 0 24 24"><polygon points="12,2 15.09,8.26 22,9.27 17,14.14 18.18,21.02 12,17.77 5.82,21.02 7,14.14 2,9.27 8.91,8.26" fill="#E8C16A"/></svg>
+  </div>
+
+  <p class="msg-body reveal">
+    Today we celebrate the woman who makes AI cool, 
+    makes knowledge beautiful, and makes life sweeter — 
+    just by being you.
+    <br><br>
+    Stay golden. Stay independent. 
+    Stay as irresistible as Kaju Katli. 🍬
+  </p>
+
+  <div class="divider-diamond reveal" style="justify-content:center;max-width:200px;margin:0 auto 24px;">
+    <div class="line"></div><div class="gem"></div><div class="line"></div>
+  </div>
+
+  <p class="msg-from reveal">With love & admiration 🌸</p>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="footer-logo">Aarya</div>
+  <div class="footer-sub">The Golden One · 8 March</div>
+  <div class="footer-line"></div>
+  <div class="footer-hearts">💛 🍬 ✨</div>
+  <div class="footer-date">Happy International Women's Day 2025</div>
+</footer>
+
+<script>
+  // ---- SCROLL PROGRESS BAR ----
+  window.addEventListener('scroll', () => {
+    const scrolled = window.scrollY;
+    const total = document.body.scrollHeight - window.innerHeight;
+    document.getElementById('progressBar').style.width = (scrolled / total * 100) + '%';
+  });
+
+  // ---- INTERSECTION OBSERVER for reveal ----
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+
+  reveals.forEach(el => observer.observe(el));
+
+  // ---- STAGGERED CHILDREN ----
+  document.querySelectorAll('.trait-grid').forEach(grid => {
+    grid.querySelectorAll('.trait-card').forEach((card, i) => {
+      if (!card.style.transitionDelay) {
+        card.style.transitionDelay = (i * 0.08) + 's';
+      }
+    });
+  });
+
+  // ---- PARTICLES ----
+  const particleContainer = document.getElementById('particles');
+  function createParticle() {
+    const p = document.createElement('div');
+    p.classList.add('particle');
+    const size = Math.random() * 8 + 3;
+    p.style.cssText = `
+      width: ${size}px;
+      height: ${size}px;
+      left: ${Math.random() * 100}%;
+      bottom: ${Math.random() * 20}%;
+      animation-duration: ${Math.random() * 6 + 4}s;
+      animation-delay: ${Math.random() * 4}s;
+      opacity: 0;
+    `;
+    particleContainer.appendChild(p);
+    setTimeout(() => p.remove(), 12000);
+  }
+  setInterval(createParticle, 1200);
+  for (let i = 0; i < 5; i++) setTimeout(createParticle, i * 300);
+</script>
+</body>
+</html>
